@@ -1,7 +1,7 @@
-[Home](Home)
+**[Home](Home)**
 
-1. [Informacion](Contact)
+1. [Instalaciones](Instalaciones)
 
-2. [About](About)
+2. [Informacion](Contact)
 
-3. 
+3. [About](About)
