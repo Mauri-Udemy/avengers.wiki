@@ -2,4 +2,4 @@
 
 Hola mundo
 
-Para mas informacion escribame aqui
+Para mas informacion escribame [aqui](Contact)
